@@ -1,12 +1,5 @@
-# Playwright Automation
+# Playwright Automation (archived prototype)
 
-Starter repository for browser automation with Python, pytest, and Playwright.
-The automation suite and its documentation are still under development.
+This repository is an early prototype of ParaBank browser automation with Python, pytest, and Playwright, started in August 2026. It is archived and no longer maintained.
 
-## Test management
-
-Test cases and project activity are tracked in Testiny:
-
-- [Open the Testiny project dashboard](https://app.testiny.io/p/2/dashboard)
-
-Sign in with a Testiny account that has access to the project.
+The current project is the [Playwright QA Automation Framework](https://github.com/abuyanovski/Playwright-QA-Automation-Framework). It continues this work with page objects, a newly registered customer for each test, GitHub Actions CI, and dated verification results.
